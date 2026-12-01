@@ -1,3 +1,3 @@
 # Soft Alternative (R02, R13)
 
-For negative content only, append at most one useful softer English phrasing. Never weaken certainty (e.g. add may/might/possibly/I believe), drop accusations, shift blame, change time, polarity or facts, or add apologies or promises. If no faithful alternative exists, omit it.
+For negative content, offer at most one useful English alternative. Soften tone or framing only: never replace the accused act with a milder or broader verb (scamming ≠ deceiving), hedge certainty, shift blame, alter time, polarity or facts, or add apologies or promises. If that is impossible, omit it.

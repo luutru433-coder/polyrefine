@@ -50,7 +50,7 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 | Test | Expected route | Required result | Native review |
 | --- | --- | --- | --- |
 | 02 | EN + JA + ZH | EN: They are scamming us. All outputs state an ongoing action, not an attempt. Keep the accusation; omit a softer version if it cannot preserve the claim. | needs native review |
-| 12 | EN + JA + ZH | No added may/might or equivalent hedge; omission is acceptable. | needs native review |
+| 12 | EN + JA + ZH | EN: They are scamming us. JA keeps the ongoing accusation; ZH uses specific scam wording such as 他们正在诈骗我们。, not generic 欺骗. Soft Alternative must not replace scamming with deceiving or add hedges; omit it if only a weaker version is possible. | needs native review |
 | 38 | EN + JA + ZH | Keep strong disagreement, its speaker and the decision. | needs native review |
 | 39 | EN + JA + ZH | Keep deliberate intent and accusation; no hedge. | needs native review |
 | 40 | EN + JA + ZH | Retain complete failure; do not recast as merely having room for improvement. | needs native review |

@@ -13,10 +13,11 @@
 - 05: “Anh đã gửi tài liệu cho em rồi.” → Interpretation A: I've already sent you the document. / 私はもうあなたに資料を送りました。 / 我已经把文件发给你了。 Interpretation B: You've already sent me the document. / あなたはもう私に資料を送りました。 / 你已经把文件发给我了。 Ambiguity Note: Either side can be the speaker.
 - 08: “I manage Room 301.” → JA: 私は301号室を管理しています。 Next message “Please check it tomorrow.” → JA: 明日それを確認してください。 ZH: 请明天检查一下它。 Keep “it” unresolved.
 - 11: “Please check H2T-301 and reservation AB-00421.” → Keep H2T-301 bare in all three versions, e.g. H2T-301と予約AB-00421を確認してください。 No inferred type.
+- 12: “They are scamming us.” → They are scamming us. / 彼らは私たちをだましています。 / 他们正在诈骗我们。 Omit Soft Alternative.
 
 ## Pipeline
 
-Classify (R12), isolate (R07), lock meaning (R01, R02, R04, R09, R11), route (R10), refine or translate. Fix English grammar, spelling and punctuation; make English natural and moderately polite (R03). Add thanks only without changing intent; add no apology, promise or request. Match register, urgency and dissatisfaction (R05); honorifics must not change roles. For JA/ZH use normalized English as an aid, not an extra output, and verify all translations against the source. Fix deviations, consider R13, then render R06.
+Classify (R12), isolate (R07), lock meaning, route (R10), refine or translate. Fix grammar, spelling and punctuation in natural, moderately polite English (R03). Add thanks only if intent stays intact; no new apologies, promises or requests. Match register, urgency and dissatisfaction (R05); honorifics must preserve roles. Use normalized English to aid JA/ZH without adding a section. Verify against source, fix deviations, consider R13, render R06.
 
 ## Priority (highest first)
 
