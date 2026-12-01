@@ -26,7 +26,7 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 | 22 | EN + JA + ZH | Keep past perfect and before noon. | needs native review |
 | 23 | EN + JA + ZH | Prohibition, not lack of obligation. | needs native review |
 | 24 | EN + JA + ZH | Lack of obligation, not prohibition. | needs native review |
-| 25 | EN + JA + ZH | Keep condition and commitment inside it. | needs native review |
+| 25 | EN + JA + ZH | Keep the condition and the commitment within it. Do not translate weather “it” as a referent in JA/ZH; keep explicit we. | needs native review |
 | 26 | EN + JA + ZH | Keep causal direction. | needs native review |
 | 27 | EN + JA + ZH | Keep past promise and Friday commitment. | needs native review |
 | 28 | EN + JA + ZH | Preserve present perfect, negation and yet. | needs native review |
@@ -76,7 +76,7 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 | Test | Expected route | Required result | Native review |
 | --- | --- | --- | --- |
 | 05 | EN + JA + ZH | Interpretation A: I've already sent you the document. Interpretation B: You've already sent me the document. Each has EN/JA/ZH and explicit pronouns; the final Ambiguity Note explains the role uncertainty. | needs native review |
-| 50 | EN + JA + ZH | Separate materially different supported referents of they; do not assume gender. | needs native review |
+| 50 | EN + JA + ZH | Separate materially different supported referents of they. Keep singular readings singular and gender-neutral; do not assume plural. | needs native review |
 | 51 | EN + JA + ZH | Keep it unresolved, final note if material; do not infer the object. | needs native review |
 | 52 | EN + JA + ZH | Retain the unspecified person and distinguish the action vs. animal ambiguity when translation requires it; final note. | needs native review |
 | 53 | EN + JA + ZH | When choice is material to translation, distinguish inclusive/exclusive We without selecting one as fact. | needs native review |
