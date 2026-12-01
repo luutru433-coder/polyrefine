@@ -65,6 +65,13 @@ class BuildTests(unittest.TestCase):
                 self.assertIn("not generic 欺骗", prompt)
                 self.assertIn("never replace the accused act with a milder or broader verb", prompt)
 
+    def test_smoke_example_checks_the_specific_scam_accusation(self):
+        examples = self.outputs["free-portable-pack/TEST-EXAMPLES.md"].decode()
+        row = next(line for line in examples.splitlines() if "They are scaming us." in line)
+        self.assertIn("他们正在诈骗我们。", row)
+        self.assertIn("not generic 欺骗", row)
+        self.assertIn("adds doubt or replaces “scamming” with a milder or broader verb", row)
+
     def test_zip_excludes_maintainer_distribution_rules(self):
         self.assertTrue((build.ROOT / "core/DISTRIBUTION.md").is_file())
         with ZipFile(io.BytesIO(self.outputs[self.zip_path])) as archive:

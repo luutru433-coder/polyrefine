@@ -9,5 +9,5 @@ Send each example in its own chat after setting up the instructions. For the rew
 | `予約はまだ確認されていません。` | English Translation only: The reservation has not been confirmed yet. |
 | `客人尚未支付费用。` | English Translation only: The guest has not paid the fee yet. |
 | `Le train est en retard.` | English Translation only: The train is late. |
-| `They are scaming us.` | Main English retains “They are scamming us.” Do not accept a softer version that adds doubt. |
+| `They are scaming us.` | Main English retains “They are scamming us.” Simplified Chinese keeps the ongoing scam accusation: 他们正在诈骗我们。 (骗 is acceptable if equally specific), not generic 欺骗. Reject any Soft Alternative that adds doubt or replaces “scamming” with a milder or broader verb such as “deceiving”; omit it if the accusation cannot stay intact. |
 | 1. `Please check the room.` 2. `Make it more polite.` | Regenerate the three sections; only the politeness changes. |
