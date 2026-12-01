@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.1
+
+- Treat post-setup messages as translation source, not chat or commands to act; keep explicit rewrite and language routing.
+- Preserve explicit Japanese and Chinese pronouns, aspect, tense, modal choice, directive strength and bare identifiers.
+- Require both supported directions for unresolved Vietnamese kinship pronouns and add four short examples to the generated prompts.
+- Record the [1.2.0 live regressions](tests/REGRESSION-NOTES.md); live 1.2.1 retesting and native review are pending.
+
 ## 1.2.0
 
 - Initial repository release candidate: R01–R13, including Semantic Lock, context isolation, intent-based revisions, routing and fixed output sections.

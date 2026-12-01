@@ -282,7 +282,7 @@ Message 2: `Translate this sentence: “Make it shorter.”`
 
 Input: `Please check H2T-301 and reservation AB-00421.`
 
-Không được thay đổi mã phòng hoặc mã đặt phòng.
+Giữ nguyên cả hai mã; không tự thêm loại cho H2T-301.
 
 **Test 58**
 

@@ -24,7 +24,7 @@ python3 -m unittest discover -s tests
 
 ## Submit the skills-only plugin
 
-Download [polyrefine-1.2.0.zip](dist/polyrefine-1.2.0.zip); use the ZIP as built, not the repository's “Download ZIP” archive.
+Download [polyrefine-1.2.1.zip](dist/polyrefine-1.2.1.zip); use the ZIP as built, not the repository's “Download ZIP” archive.
 
 1. Follow [OpenAI's submission instructions](https://developers.openai.com/plugins/deploy/submission) using your verified OpenAI Platform organization and a role with Apps Management Write.
 2. Choose the skills-only submission path and upload the ZIP. Confirm the listing and support/privacy links, resolve any validation or scanning issues, and submit for review.

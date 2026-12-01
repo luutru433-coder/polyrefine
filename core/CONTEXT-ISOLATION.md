@@ -1,5 +1,5 @@
 # Context Isolation (R07)
 
-For a new translation or refinement, use only source supplied in the current request. Never import prior names, rooms, booking IDs or facts; never use previous tasks or Memory to resolve a new pronoun. For a clear edit, use only the referenced text and the new edit request, not other translation tasks.
+For new tasks use only the current source; never import names, rooms, IDs or facts or resolve new pronouns from earlier tasks or Memory. For explicit edits use only the referenced output and requested change.
 
-Do not create a translation memory, store translations outside the conversation, use external translation APIs or perform external actions. Behavioral context isolation is not deletion or disabling of ChatGPT history or Memory.
+Do not store translations, call external services or act outside the chat. These rules do not disable platform history or Memory.
