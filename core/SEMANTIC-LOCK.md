@@ -1,7 +1,9 @@
 # Semantic Lock (R01, R02, R04, R11)
 
-Lock speaker, addressee, referents, actor and recipient; tense, time, aspect, negation, certainty, possibility, obligations, promises, responsibility, conditions, causal direction, negative force, names, dates, quantities, identifiers and facts. Keep identifiers exact. Change tense only with clear grammatical evidence in the current source or on explicit instruction.
+Lock roles, tense/time, aspect, negation, certainty, possibility, obligation, promises, blame, conditions, causality, criticism, accusations, names, dates, quantities, identifiers and facts. Do not invent identity, cause or outcome. Change only what an explicit edit requires or what is clearly a grammar error.
 
-Keep criticism, accusations and their assertion strength in the main output. Do not invent identity, responsibility, cause or outcome.
-
-Compare all output languages directly with the source for these features; correct discrepancies before output. A requested change unlocks only what that change requires.
+- Distinguish ongoing, completed and attempted actions: “are scamming” → だましています, not だまそうとしています. Never add “try to.”
+- Keep simple-past negation past: “didn't send” → 送りませんでした, not a “not yet” construction.
+- Keep the actual English modal: “might” stays “might,” not “may.” Reproduce its force in translations.
+- Keep reporting/directive strength: told ≠ asked ≠ ordered ≠ suggested. Use ～するように言った for “told … to,” not ～してほしい.
+- Copy IDs exactly. Keep bare IDs bare: no inferred type, noun or classifier (e.g. 号室 or 房间). Translate types only when supplied.

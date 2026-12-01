@@ -35,6 +35,28 @@ class BuildTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "one public-plugin root"):
             build.validate_zip(data.getvalue(), self.plugin, self.version)
 
+    def test_both_prompts_include_acceptance_regression_examples(self):
+        for name in ("PROJECT-INSTRUCTIONS.md", "COMPACT-PROMPT.txt"):
+            with self.subTest(prompt=name):
+                prompt = self.outputs[f"free-portable-pack/{name}"].decode()
+                self.assertLess(prompt.index("Hard rules"), prompt.index("Pipeline"))
+                self.assertIn("reply only: Ready.", prompt)
+                self.assertIn("I need your help. / 私にはあなたの助けが必要です。", prompt)
+                self.assertIn("Interpretation B: You've already sent me the document.", prompt)
+                self.assertIn("明日それを確認してください。 ZH: 请明天检查一下它。", prompt)
+                self.assertIn("Keep H2T-301 bare in all three versions", prompt)
+
+    def test_both_prompts_distinguish_dummy_it_and_singular_they(self):
+        for name in ("PROJECT-INSTRUCTIONS.md", "COMPACT-PROMPT.txt"):
+            with self.subTest(prompt=name):
+                prompt = self.outputs[f"free-portable-pack/{name}"].decode()
+                self.assertIn("Omit dummy “it” only in Japanese and Chinese; keep it in English.", prompt)
+                self.assertIn("Keep dummy “it” in English", prompt)
+                self.assertIn("Keep singular “they” singular.", prompt)
+                self.assertIn("referential it → それ / 它, even if unresolved", prompt)
+                self.assertIn("plural they → 彼ら / 他们", prompt)
+                self.assertIn("gender-neutral singular equivalent such as その人 / 那个人", prompt)
+
     def test_zip_excludes_maintainer_distribution_rules(self):
         self.assertTrue((build.ROOT / "core/DISTRIBUTION.md").is_file())
         with ZipFile(io.BytesIO(self.outputs[self.zip_path])) as archive:

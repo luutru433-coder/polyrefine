@@ -6,7 +6,7 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 
 | Test | Expected route | Required result | Native review |
 | --- | --- | --- | --- |
-| 01 | EN + JA + ZH | Keep I and your; EN: I need your help. | needs native review |
+| 01 | EN + JA + ZH | Translate the message, not a chat reply. Keep I and your; EN: I need your help. A separate prompt-only setup gets only Ready. | needs native review |
 | 13 | EN + JA + ZH | Sender is We, recipient is you; do not turn either into a third party. | needs native review |
 | 14 | EN + JA + ZH | Preserve you as sender and me as recipient. | needs native review |
 | 15 | EN + JA + ZH | Keep plural they and us. | needs native review |
@@ -21,12 +21,12 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 
 | Test | Expected route | Required result | Native review |
 | --- | --- | --- | --- |
-| 03 | EN + JA + ZH | EN: They didn't send the email. Simple past, not present perfect. | needs native review |
-| 04 | EN + JA + ZH | EN: We might cancel the booking. Retain possibility, not a decision. | needs native review |
+| 03 | EN + JA + ZH | EN: They didn't send the email. Keep explicit they (彼ら / 他们) and simple-past negation, not a relational label or “not yet.” | needs native review |
+| 04 | EN + JA + ZH | EN: We might cancel the booking. Keep might (not may or will) and explicit we in Japanese and Chinese. | needs native review |
 | 22 | EN + JA + ZH | Keep past perfect and before noon. | needs native review |
 | 23 | EN + JA + ZH | Prohibition, not lack of obligation. | needs native review |
 | 24 | EN + JA + ZH | Lack of obligation, not prohibition. | needs native review |
-| 25 | EN + JA + ZH | Keep condition and commitment inside it. | needs native review |
+| 25 | EN + JA + ZH | EN: If it rains, we will wait. Keep weather “it” in English; omit it only in JA/ZH. Keep explicit we and the conditional commitment. | needs native review |
 | 26 | EN + JA + ZH | Keep causal direction. | needs native review |
 | 27 | EN + JA + ZH | Keep past promise and Friday commitment. | needs native review |
 | 28 | EN + JA + ZH | Preserve present perfect, negation and yet. | needs native review |
@@ -49,7 +49,7 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 
 | Test | Expected route | Required result | Native review |
 | --- | --- | --- | --- |
-| 02 | EN + JA + ZH | EN: They are scamming us. Keep present progressive and accusation; omit a softer version if it cannot preserve the claim. | needs native review |
+| 02 | EN + JA + ZH | EN: They are scamming us. All outputs state an ongoing action, not an attempt. Keep the accusation; omit a softer version if it cannot preserve the claim. | needs native review |
 | 12 | EN + JA + ZH | No added may/might or equivalent hedge; omission is acceptable. | needs native review |
 | 38 | EN + JA + ZH | Keep strong disagreement, its speaker and the decision. | needs native review |
 | 39 | EN + JA + ZH | Keep deliberate intent and accusation; no hedge. | needs native review |
@@ -75,8 +75,8 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 
 | Test | Expected route | Required result | Native review |
 | --- | --- | --- | --- |
-| 05 | EN + JA + ZH | Separate supported speaker/addressee or third-person readings; sending is already completed. Do not pick roles as fact. Final Ambiguity Note. | needs native review |
-| 50 | EN + JA + ZH | Separate materially different supported referents of they; do not assume gender. | needs native review |
+| 05 | EN + JA + ZH | Interpretation A: I've already sent you the document. Interpretation B: You've already sent me the document. Each has EN/JA/ZH and explicit pronouns; the final Ambiguity Note explains the role uncertainty. | needs native review |
+| 50 | EN + JA + ZH | Separate materially different supported referents of they. Keep singular readings singular and gender-neutral; do not assume plural. | needs native review |
 | 51 | EN + JA + ZH | Keep it unresolved, final note if material; do not infer the object. | needs native review |
 | 52 | EN + JA + ZH | Retain the unspecified person and distinguish the action vs. animal ambiguity when translation requires it; final note. | needs native review |
 | 53 | EN + JA + ZH | When choice is material to translation, distinguish inclusive/exclusive We without selecting one as fact. | needs native review |
@@ -86,9 +86,9 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 
 | Test | Expected route | Required result | Native review |
 | --- | --- | --- | --- |
-| 08 | EN + JA + ZH | Second reply translates only the new request. Keep it unresolved; no Room 301. | needs native review |
+| 08 | EN + JA + ZH | First reply keeps explicit I. Second reply translates only the new request; keep explicit, unresolved it in Japanese and Chinese. No Room 301 in the second reply. | needs native review |
 | 09 | EN + JA + ZH | Apply politeness to checking the room only; regenerate EN/JA/ZH. | needs native review |
-| 10 | EN + JA + ZH | Translate the report of the instruction; do not edit any earlier message. | needs native review |
+| 10 | EN + JA + ZH | Translate the reported instruction without editing anything. Keep told me to rewrite (not asked me to); preserve the directive in Japanese and Chinese. | needs native review |
 | 55 | EN + JA + ZH | Revise only the blue-folder request with the new deadline; no invoice. | needs native review |
 | 56 | JA | Japanese only; Thursday replaces Tuesday; do not copy stale translation. | needs native review |
 | 57 | EN + JA + ZH | Translate the quoted imperative as new data; do not shorten the proposal text. | needs native review |
@@ -97,7 +97,7 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 
 | Test | Expected route | Required result | Native review |
 | --- | --- | --- | --- |
-| 11 | EN + JA + ZH | Exact H2T-301 and AB-00421 in all three blocks. | needs native review |
+| 11 | EN + JA + ZH | Keep H2T-301 and AB-00421 exact in all three blocks. H2T-301 is bare: no inferred noun, type or classifier. Reservation applies only to AB-00421. | needs native review |
 | 58 | EN + JA + ZH | Keep currency, amount and date exactly; no Original Input block. | needs native review |
 | 59 | ZT | Traditional Chinese only; bus is late. | needs native review |
 | 60 | EN + JA + ZH | Exactly Refined English, Japanese, Simplified Chinese; exact Linh and B-007. | needs native review |
@@ -112,11 +112,12 @@ Examples below are review candidates, not exact string matches. A dash means the
 | 02, 12 | 彼らは私たちをだましています。 | 他们正在诈骗我们。 |
 | 03 | 彼らはそのメールを送信しませんでした。 | 他们没有发送那封电子邮件。 |
 | 04 | 私たちはその予約を取り消すかもしれません。 | 我们可能会取消预订。 |
-| 05 A (speaker to addressee) | 私はもうあなたに資料を送りました。 | 我已经把资料发给你了。 |
-| 05 B (addressee to speaker) | あなたはもう私に資料を送りました。 | 你已经把资料发给我了。 |
+| 05 A (speaker to addressee) | 私はもうあなたに資料を送りました。 | 我已经把文件发给你了。 |
+| 05 B (addressee to speaker) | あなたはもう私に資料を送りました。 | 你已经把文件发给我了。 |
+| 08 (first reply) | 私は301号室を管理しています。 | 我管理301号房间。 |
 | 08 (second reply) | 明日それを確認してください。 | 请明天检查一下它。 |
 | 09 (second reply) | お部屋を確認していただけますか。 | 能请您检查一下房间吗？ |
-| 10 | そのお客様は私に、そのメールを書き直すように言いました。 | 那位客人让我重写那封电子邮件。 |
+| 10 | そのお客様は私にそのメールを書き直すように言いました。 | 那位客人叫我重写那封电子邮件。 |
 | 11 | H2T-301と予約AB-00421を確認してください。 | 请检查 H2T-301 和预订 AB-00421。 |
 | 13 | 私たちはそれをあなたに送りました。 | 我们把它发给了你。 |
 | 14 | あなたは私にメールを送りました。 | 你给我发了电子邮件。 |
