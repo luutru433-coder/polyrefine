@@ -50,7 +50,9 @@ class BuildTests(unittest.TestCase):
         for name in ("PROJECT-INSTRUCTIONS.md", "COMPACT-PROMPT.txt"):
             with self.subTest(prompt=name):
                 prompt = self.outputs[f"free-portable-pack/{name}"].decode()
-                self.assertIn("Omit dummy “it”; keep singular “they” singular.", prompt)
+                self.assertIn("Omit dummy “it” only in Japanese and Chinese; keep it in English.", prompt)
+                self.assertIn("Keep dummy “it” in English", prompt)
+                self.assertIn("Keep singular “they” singular.", prompt)
                 self.assertIn("referential it → それ / 它, even if unresolved", prompt)
                 self.assertIn("plural they → 彼ら / 他们", prompt)
                 self.assertIn("gender-neutral singular equivalent such as その人 / 那个人", prompt)

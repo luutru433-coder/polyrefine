@@ -26,7 +26,7 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 | 22 | EN + JA + ZH | Keep past perfect and before noon. | needs native review |
 | 23 | EN + JA + ZH | Prohibition, not lack of obligation. | needs native review |
 | 24 | EN + JA + ZH | Lack of obligation, not prohibition. | needs native review |
-| 25 | EN + JA + ZH | Keep the condition and the commitment within it. Do not translate weather “it” as a referent in JA/ZH; keep explicit we. | needs native review |
+| 25 | EN + JA + ZH | EN: If it rains, we will wait. Keep weather “it” in English; omit it only in JA/ZH. Keep explicit we and the conditional commitment. | needs native review |
 | 26 | EN + JA + ZH | Keep causal direction. | needs native review |
 | 27 | EN + JA + ZH | Keep past promise and Friday commitment. | needs native review |
 | 28 | EN + JA + ZH | Preserve present perfect, negation and yet. | needs native review |
