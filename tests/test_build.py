@@ -57,6 +57,14 @@ class BuildTests(unittest.TestCase):
                 self.assertIn("plural they → 彼ら / 他们", prompt)
                 self.assertIn("gender-neutral singular equivalent such as その人 / 那个人", prompt)
 
+    def test_both_prompts_preserve_case_12_accusation(self):
+        for name in ("PROJECT-INSTRUCTIONS.md", "COMPACT-PROMPT.txt"):
+            with self.subTest(prompt=name):
+                prompt = self.outputs[f"free-portable-pack/{name}"].decode()
+                self.assertIn("他们正在诈骗我们。 Omit Soft Alternative.", prompt)
+                self.assertIn("not generic 欺骗", prompt)
+                self.assertIn("never replace the accused act with a milder or broader verb", prompt)
+
     def test_zip_excludes_maintainer_distribution_rules(self):
         self.assertTrue((build.ROOT / "core/DISTRIBUTION.md").is_file())
         with ZipFile(io.BytesIO(self.outputs[self.zip_path])) as archive:

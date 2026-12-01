@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2
+
+- Preserve specific accusations in translations and in any Soft Alternative. Add a scamming example that uses 诈骗 and omits the weaker alternative.
+- Record the 1.2.1 retest results for cases 08–12; live 1.2.2 retesting and native review are pending.
+
 ## 1.2.1
 
 - Treat post-setup messages as translation source, not chat or commands to act; keep explicit rewrite and language routing.
