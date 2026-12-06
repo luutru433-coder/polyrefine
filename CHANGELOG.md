@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.5
+
+- Show both Vietnamese pronoun readings with complete language labels, route identifiable non-English/non-Vietnamese sources to English by default, and flag unidentifiable language without echoing the input.
+- Check named and unnamed pronoun referents; preserve reported futures and avoid shifting tense based on the current date.
+- In the [three-run Compact Prompt gate](tests/REGRESSION-NOTES.md#125-live-gate), 57/60 cases and all 12 critical cases met the two-of-three bar. Cases 49, 50 and 53 remain unresolved; native review and other entry points have not been verified.
+
 ## 1.2.3
 
 - Preserve modals, explicit pronouns, exclusive deadlines, currency codes and date spellings; complete English sentences without inventing an actor.

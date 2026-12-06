@@ -42,7 +42,22 @@ class BuildTests(unittest.TestCase):
                 self.assertLess(prompt.index("Hard rules"), prompt.index("Pipeline"))
                 self.assertIn("reply only: Ready.", prompt)
                 self.assertIn("I need your help. / 私にはあなたの助けが必要です。", prompt)
-                self.assertIn("Interpretation B: You've already sent me the document.", prompt)
+                case_05 = prompt.split("05 — “Anh đã gửi tài liệu cho em rồi.”", 1)[1]
+                example = case_05.split("Either side can be the speaker.", 1)[0]
+                self.assertEqual(
+                    [line.strip("*") for line in example.splitlines() if line.strip()],
+                    [
+                        "Interpretation A",
+                        "Refined English", "I've already sent you the document.",
+                        "Japanese", "私はもうあなたに資料を送りました。",
+                        "Simplified Chinese", "我已经把文件发给你了。",
+                        "Interpretation B",
+                        "Refined English", "You've already sent me the document.",
+                        "Japanese", "あなたはもう私に資料を送りました。",
+                        "Simplified Chinese", "你已经把文件发给我了。",
+                        "Ambiguity Note",
+                    ],
+                )
                 self.assertIn("明日それを確認してください。 ZH: 请明天检查一下它。", prompt)
                 self.assertIn("Keep H2T-301 bare in all three versions", prompt)
 
@@ -84,9 +99,12 @@ class BuildTests(unittest.TestCase):
                     "Translate date words without changing the date",
                     "passive or neutral construction without inventing an actor",
                     "add necessity, expectations", "A completed act is not a decision to act.",
-                    "each material reading its own full Interpretation",
-                    "A includes you, B excludes you", "including Ambiguity Note",
-                    "on its own line",
+                    "each material reading a full Interpretation, not just a note",
+                    "A includes you; B excludes you", "including Ambiguity Note",
+                    "on its own line", "an unnamed single person and an unnamed group",
+                    "No identifiable language → Ambiguity Note only",
+                    "do not echo the input or add translation labels",
+                    "reported “would wait” → 待つと, not 待つつもりだと",
                 ):
                     self.assertIn(guard, prompt)
 
