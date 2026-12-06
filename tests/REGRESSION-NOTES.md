@@ -27,4 +27,25 @@ Cases 06, 07, 09 and 12 passed in 1.2.0. Cases 13–60, ChatGPT Free, and a phys
 | 11 | Pass | Both IDs remained exact in all languages; only AB-00421 was labeled a reservation. |
 | 12 | Fail | English and Japanese kept the main accusation. Chinese used generic 欺骗 instead of a specific scam term; Soft Alternative weakened scamming to deceiving. |
 
-In 1.2.2, keep the specific scam accusation in every language and omit any Soft Alternative that would weaken it. Japanese and Chinese candidates still need native review; 1.2.2 has not been rerun live.
+In 1.2.2, the rules preserve the specific scam accusation in every language and omit any Soft Alternative that would weaken it.
+
+## 1.2.2 live run
+
+Compact Prompt on ChatGPT desktop web, with unpersonalized temporary chats per case: **01–12: 12/12 pass; 13–60: 36/48 pass**. The 12 failures to retest in 1.2.3:
+
+| Case | Observed failure |
+| --- | --- |
+| 32 | Changed Can to Could and dropped explicit “you” in Japanese. |
+| 36 | Japanese used an inclusive rather than exclusive 3 p.m. deadline. |
+| 38 | Soft Alternative added a necessity to express disagreement. |
+| 41 | Soft Alternative introduced an expectation and blurred non-delivery. |
+| 45 | Returned a subjectless English fragment. |
+| 48 | Japanese used an inclusive rather than exclusive 5 p.m. deadline. |
+| 50 | Combined possible referents instead of giving distinct full interpretations. |
+| 52 | Assumed who “her” referred to and put the note inline with its label. |
+| 53 | Did not distinguish inclusive and exclusive “we.” |
+| 55 | Revised the correct request, but Japanese used an inclusive noon deadline. |
+| 57 | Changed completed rejection to a decision to reject in the Soft Alternative; put the note inline with its label. |
+| 58 | Localized the currency code and date in Japanese and Chinese. |
+
+Native Japanese and Chinese review, Project and plugin runs, mobile, and Free-account verification remain separate gates.

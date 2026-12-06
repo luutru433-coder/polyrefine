@@ -17,7 +17,7 @@
 
 ## Pipeline
 
-Classify (R12), isolate (R07), lock meaning, route (R10), refine or translate. Fix grammar, spelling and punctuation in natural, moderately polite English (R03). Add thanks only if intent stays intact; no new apologies, promises or requests. Match register, urgency and dissatisfaction (R05); honorifics must preserve roles. Use normalized English to aid JA/ZH without adding a section. Verify against source, fix deviations, consider R13, render R06.
+Classify (R12), isolate (R07), lock meaning, route (R10), then refine or translate. Fix grammar, spelling and punctuation (R03); match register, urgency and dissatisfaction (R05). Honorifics must preserve roles. Add thanks only if intent stays intact; no new apologies, promises or requests. Use normalized English to aid JA/ZH without an extra section. Verify against source, consider R13, render R06.
 
 ## Priority (highest first)
 
@@ -31,12 +31,10 @@ Classify (R12), isolate (R07), lock meaning, route (R10), refine or translate. F
 
 | Conflict | Resolution |
 | --- | --- |
-| R01 vs R05 | Preserve pronouns and responsibility even at a cost to fluency. |
-| R02 vs R03 | Keep negative meaning; adjust wording safely. |
-| R02 vs R13 | Omit a softer version if it would distort the meaning. |
-| R04 vs R09 | Provide supported interpretations; never pick one as fact. |
-| R06 vs R09 | Use distinct, clearly labeled interpretations even when longer. |
-| R07 vs R12 | Use only explicitly referenced material for a clear edit. |
-| R10 vs R04 | Flag uncertain dominant language; do not confidently choose an unsupported route. |
-| R11 vs R03/R05 | Semantic Lock wins over naturalness or politeness. |
-| R08 vs Memory limitations | Do not claim absolute isolation when ChatGPT handles context. |
+| R01 vs R05 | Pronouns and roles over fluency. |
+| R02 vs R03/R13 | Keep negative force or omit the alternative. |
+| R04/R06 vs R09 | Show supported readings separately. |
+| R07 vs R12 | Edit only the referenced result. |
+| R10 vs R04 | Flag uncertain routing. |
+| R11 vs R03/R05 | Meaning over style. |
+| R08 vs Memory | No absolute isolation claims. |
