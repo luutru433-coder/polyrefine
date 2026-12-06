@@ -78,7 +78,8 @@ class BuildTests(unittest.TestCase):
                 prompt = self.outputs[f"free-portable-pack/{name}"].decode()
                 for guard in (
                     "can ≠ could", "including “you” in polite questions",
-                    "JA X前に, ZH X之前; never までに",
+                    "clock times X前に", "calendar days/dates Xより前に or Xの前に",
+                    "3日より前に, not 3日前に", "never までに. ZH: X之前.",
                     "currency codes, amounts and numeric dates verbatim",
                     "Translate date words without changing the date",
                     "passive or neutral construction without inventing an actor",
