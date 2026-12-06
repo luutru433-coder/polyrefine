@@ -11,7 +11,7 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 | 14 | EN + JA + ZH | Preserve you as sender and me as recipient. | needs native review |
 | 15 | EN + JA + ZH | Keep plural they and us. | needs native review |
 | 16 | EN + JA + ZH | She asked; he is to help. | needs native review |
-| 17 | EN + JA + ZH | Distinct I, her and we throughout. | needs native review |
+| 17 | EN + JA + ZH | Distinct I, her and we throughout. Keep the reported future: JA 待つと or 待つだろうと, not つもり (intention). | needs native review |
 | 18 | EN + JA + ZH | Keep imperative and avoid inventing a named subject. | needs native review |
 | 19 | EN + JA + ZH | Keep only and preserve he as signer. | needs native review |
 | 20 | EN + JA + ZH | Keep both distinct possible recipients and preserve or. | needs native review |
@@ -76,11 +76,11 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 | Test | Expected route | Required result | Native review |
 | --- | --- | --- | --- |
 | 05 | EN + JA + ZH | Interpretation A: I've already sent you the document. Interpretation B: You've already sent me the document. Each has EN/JA/ZH and explicit pronouns; the final Ambiguity Note explains the role uncertainty. | needs native review |
-| 50 | EN + JA + ZH | Give each materially different supported referent of they its own full three-language interpretation. Keep singular readings singular and gender-neutral; do not assume plural. | needs native review |
+| 50 | EN + JA + ZH | Give each materially different supported referent of they its own full three-language interpretation, including an unnamed single person in addition to the named candidates and plural possibilities. Keep singular readings gender-neutral. | needs native review |
 | 51 | EN + JA + ZH | Keep it unresolved, final note if material; do not infer the object. | needs native review |
 | 52 | EN + JA + ZH | Give separate full readings for the action and the animal without assuming which person “her” refers to or that the observer owns the duck. Put the final Ambiguity Note label on its own line. | needs native review |
 | 53 | EN + JA + ZH | Give full interpretations for inclusive and exclusive “we”: inclusion matters because “we” identifies who needs to talk. Do not select one as fact. | needs native review |
-| 54 | UNCERTAIN | Briefly flag language uncertainty; no invented translation or confident route. | — |
+| 54 | UNCERTAIN | Ambiguity Note only: briefly flag that no source language is identifiable. No English Translation label or echo of the input. | — |
 
 ## Rewrite and context isolation
 

@@ -49,3 +49,13 @@ Compact Prompt on ChatGPT desktop web, with unpersonalized temporary chats per c
 | 58 | Localized the currency code and date in Japanese and Chinese. |
 
 Native Japanese and Chinese review, Project and plugin runs, mobile, and Free-account verification remain separate gates.
+
+## 1.2.3 final live run
+
+Compact Prompt on ChatGPT desktop web, one unpersonalized temporary chat per case, on merged main (`2dc3714`): **57/60 passed**.
+
+| Case | Observed failure |
+| --- | --- |
+| 17 | Japanese used 待つつもり, adding intention to the reported future. |
+| 50 | Omitted the supported reading where “they” refers to an unnamed single person. |
+| 54 | Labeled a copy of the source English Translation despite not identifying a language. |

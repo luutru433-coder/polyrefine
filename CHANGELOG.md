@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.4
+
+- Preserve reported futures and conditionals without adding intention.
+- Include supported unnamed pronoun referents, including a single person, and use only Ambiguity Note when no source language is identifiable.
+- Record the [final 1.2.3 live run](tests/REGRESSION-NOTES.md#123-final-live-run).
+
 ## 1.2.3
 
 - Preserve modals, explicit pronouns, exclusive deadlines, currency codes and date spellings; complete English sentences without inventing an actor.

@@ -82,11 +82,21 @@ class BuildTests(unittest.TestCase):
                     "3日より前に, not 3日前に", "never までに. ZH: X之前.",
                     "currency codes, amounts and numeric dates verbatim",
                     "Translate date words without changing the date",
-                    "passive or neutral construction without inventing an actor",
+                    "use passive or neutral wording, not a guessed “I”",
                     "add necessity, expectations", "A completed act is not a decision to act.",
                     "each material reading its own full Interpretation",
                     "A includes you, B excludes you", "including Ambiguity Note",
                     "on its own line",
+                    "Preserve reported futures and conditionals without adding intention",
+                    "待つと / 待つだろうと, not つもり",
+                    "plausible unmentioned third parties", "a separate unnamed individual",
+                    "named people separately and jointly",
+                    "output only Ambiguity Note; no translation label or source echo",
+                    "Explain briefly under the label",
+                    "Each repeats the exact routed labels, alone on separate lines",
+                    "“Refine only:” → Refined English only",
+                    "“Translate this sentence:” without a target uses the source's default route",
+                    "Never update tense against today's date",
                 ):
                     self.assertIn(guard, prompt)
 
