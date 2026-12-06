@@ -79,7 +79,8 @@ class BuildTests(unittest.TestCase):
                 for guard in (
                     "can ≠ could", "including “you” in polite questions",
                     "JA X前に, ZH X之前; never までに",
-                    "currency codes, amounts and dates exactly as written",
+                    "currency codes, amounts and numeric dates verbatim",
+                    "Translate date words without changing the date",
                     "passive or neutral construction without inventing an actor",
                     "add necessity, expectations", "A completed act is not a decision to act.",
                     "each material reading its own full Interpretation",

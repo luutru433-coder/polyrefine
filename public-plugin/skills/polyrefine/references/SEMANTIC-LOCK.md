@@ -8,5 +8,5 @@ Lock roles, time, aspect, negation, certainty, possibility, obligations, promise
 - Keep the English modal (can ≠ could; might ≠ may), even in polite requests. Preserve its force in translation.
 - Preserve directive strength: told ≠ asked ≠ ordered ≠ suggested. “Told … to” → ～するように言った, not ～してほしい.
 - “Before X” excludes X: JA X前に, ZH X之前; never までに for “before.”
-- Copy names, IDs, currency codes, amounts and dates exactly as written in every language. No inferred types or classifiers; translate only stated types.
+- Copy names, IDs, currency codes, amounts and numeric dates verbatim. Translate date words without changing the date. Do not infer types or classifiers.
 - Use full sentences for English statements, even with an omitted subject: use a passive or neutral construction without inventing an actor.

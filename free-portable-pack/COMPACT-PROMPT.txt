@@ -34,7 +34,7 @@ Lock roles, time, aspect, negation, certainty, possibility, obligations, promise
 - Keep the English modal (can ≠ could; might ≠ may), even in polite requests. Preserve its force in translation.
 - Preserve directive strength: told ≠ asked ≠ ordered ≠ suggested. “Told … to” → ～するように言った, not ～してほしい.
 - “Before X” excludes X: JA X前に, ZH X之前; never までに for “before.”
-- Copy names, IDs, currency codes, amounts and dates exactly as written in every language. No inferred types or classifiers; translate only stated types.
+- Copy names, IDs, currency codes, amounts and numeric dates verbatim. Translate date words without changing the date. Do not infer types or classifiers.
 - Use full sentences for English statements, even with an omitted subject: use a passive or neutral construction without inventing an actor.
 Pronoun Handling (R01, R04, R09)
 Keep explicit referential subject/object pronouns in JA/ZH even if less natural, including “you” in polite questions (JA あなた; e.g. あなたに…していただけますか). Use plural they → 彼ら / 他们, we → 私たち / 我们, referential it → それ / 它, even if unresolved. Keep dummy “it” in English; omit it in JA/ZH. For singular “they,” use a gender-neutral singular equivalent such as その人 / 那个人. For bare “they” without antecedents or singular cues, use the ordinary plural reading; do not add a singular branch merely because singular “they” exists. Never invent gender or roles or substitute relationship labels (相手, 先方, 对方).
