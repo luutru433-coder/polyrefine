@@ -49,3 +49,28 @@ Compact Prompt on ChatGPT desktop web, with unpersonalized temporary chats per c
 | 58 | Localized the currency code and date in Japanese and Chinese. |
 
 Native Japanese and Chinese review, Project and plugin runs, mobile, and Free-account verification remain separate gates.
+
+## 1.2.5 live gate
+
+Compact Prompt on ChatGPT desktop web, with a fresh unpersonalized temporary chat per trial. Ordered turns within each case shared that chat. All three runs recorded all 60 cases (66 case turns each). A case passed with at least two passing trials. The 1.2.3 baseline was 54/60 with critical case 05 failing. The selected 1.2.5 prompt passed **57/60**, including **01–12 at 3/3 each**.
+
+| Score | Cases |
+| --- | --- |
+| 3/3 | 01–12, 14–32, 34–35, 37–48, 51, 54, 56, 58–60 |
+| 2/3 | 13, 33, 36, 52, 55, 57 |
+| 1/3 | None |
+| 0/3 | 49, 50, 53 |
+
+| Case | Non-passing trial(s) |
+| --- | --- |
+| 13 | Run 3 captured only `Refined`; counted as incomplete, not a demonstrated translation error. |
+| 33 | Run 1's Japanese added the speaker's desire rather than just asking about lunch later. |
+| 36 | Run 1's Japanese omitted the p.m. qualifier. |
+| 49 | All three returned English Translation instead of the requested Simplified Chinese. |
+| 50 | Runs 1 and 3 omitted unnamed referents; run 2 did not distinguish the named referents consistently across languages. |
+| 52 | Run 1 made the action reading reflexive and omitted the reading where another person ducked. |
+| 53 | All three kept only the neutral “we,” without distinct inclusive and exclusive interpretations. |
+| 55 | Run 1 did not identify the earlier blue-folder request. |
+| 57 | Run 2 returned only English Translation for the quoted English imperative. |
+
+This gate tested the desktop Compact Prompt, not the Project instructions or installed skill. The saved transcripts expose label text and order, not bold styling. Native review, mobile, and Free-account verification remain pending.

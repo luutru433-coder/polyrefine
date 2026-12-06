@@ -99,9 +99,12 @@ class BuildTests(unittest.TestCase):
                     "Translate date words without changing the date",
                     "passive or neutral construction without inventing an actor",
                     "add necessity, expectations", "A completed act is not a decision to act.",
-                    "each material reading its own full Interpretation",
-                    "A includes you, B excludes you", "including Ambiguity Note",
-                    "on its own line",
+                    "each material reading a full Interpretation, not just a note",
+                    "A includes you; B excludes you", "including Ambiguity Note",
+                    "on its own line", "an unnamed single person and an unnamed group",
+                    "No identifiable language → Ambiguity Note only",
+                    "do not echo the input or add translation labels",
+                    "reported “would wait” → 待つと, not 待つつもりだと",
                 ):
                     self.assertIn(guard, prompt)
 
