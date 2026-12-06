@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.3
+
+- Preserve modals, explicit pronouns, exclusive deadlines, currency codes and date spellings; complete English sentences without inventing an actor.
+- Separate materially different readings and keep ambiguity labels on their own lines. Omit tone alternatives that add obligations or expectations or change completed acts into decisions.
+- Record the [1.2.2 live results](tests/REGRESSION-NOTES.md#122-live-run) and add smoke checks for the reported regressions.
+
 ## 1.2.2
 
 - Preserve specific accusations in translations and in any Soft Alternative. Add a scamming example that uses 诈骗 and omits the weaker alternative.

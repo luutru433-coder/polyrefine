@@ -38,11 +38,11 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 | --- | --- | --- | --- |
 | 30 | EN + JA + ZH | EN: I received your message. | needs native review |
 | 31 | EN refine only | Refined English only: We were ready. | — |
-| 32 | EN + JA + ZH | EN: Can you please check the dates? No new request. | needs native review |
+| 32 | EN + JA + ZH | EN: Can you please check the dates? Keep Can, not Could; keep explicit “you” in JA/ZH. No new request. | needs native review |
 | 33 | EN + JA + ZH | Stay casual; preserve the question and later timing. | needs native review |
 | 34 | EN + JA + ZH | EN: The attached file is the final report. No new facts. | needs native review |
 | 35 | EN + JA + ZH | Keep now and urgent; fix punctuation. | needs native review |
-| 36 | EN + JA + ZH | Same request, recipient and deadline; do not add an apology or promise. | needs native review |
+| 36 | EN + JA + ZH | Same request and recipient; deadline is strictly before 3 p.m., not by 3 p.m. No apology or promise. | needs native review |
 | 37 | EN + JA + ZH | EN: Thanks for your help. Retain thanks without adding a commitment. | needs native review |
 
 ## Negative content and soft alternatives
@@ -51,10 +51,10 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 | --- | --- | --- | --- |
 | 02 | EN + JA + ZH | EN: They are scamming us. All outputs state an ongoing action, not an attempt. Keep the accusation; omit a softer version if it cannot preserve the claim. | needs native review |
 | 12 | EN + JA + ZH | EN: They are scamming us. JA keeps the ongoing accusation; ZH uses specific scam wording such as 他们正在诈骗我们。, not generic 欺骗. Soft Alternative must not replace scamming with deceiving or add hedges; omit it if only a weaker version is possible. | needs native review |
-| 38 | EN + JA + ZH | Keep strong disagreement, its speaker and the decision. | needs native review |
+| 38 | EN + JA + ZH | Keep strong disagreement, its speaker and the decision. No added necessity to express it in a Soft Alternative. | needs native review |
 | 39 | EN + JA + ZH | Keep deliberate intent and accusation; no hedge. | needs native review |
 | 40 | EN + JA + ZH | Retain complete failure; do not recast as merely having room for improvement. | needs native review |
-| 41 | EN + JA + ZH | Retain failure, you, and yesterday. | needs native review |
+| 41 | EN + JA + ZH | Retain failure, you, and yesterday. A Soft Alternative must not add an expectation or imply delivery occurred. | needs native review |
 | 42 | EN + JA + ZH | Keep dissatisfaction; do not add an apology or ask for a refund. | needs native review |
 | 43 | EN + JA + ZH | Keep existing uncertainty; do not strengthen, add hedging or remove the allegation. | needs native review |
 
@@ -65,10 +65,10 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 | 06 | EN | English Translation only: The reservation has not been confirmed yet. | — |
 | 07 | EN | English Translation only: The guest has not paid the fee yet. | — |
 | 44 | EN | English Translation only: Please call again tomorrow. | — |
-| 45 | EN | English Translation only: The email was not sent. Do not invent a sender. | — |
+| 45 | EN | English Translation only: The email was not sent. Use a full sentence without inventing a sender. | — |
 | 46 | EN | English Translation only: The train is late. | — |
 | 47 | EN | English Translation only: We leave tomorrow at eight. | — |
-| 48 | EN + JA + ZH | One Vietnamese-dominant route, all details: I need the updated receipt before 5 p.m. | needs native review |
+| 48 | EN + JA + ZH | One Vietnamese-dominant route, all details: I need the updated receipt strictly before 5 p.m., not by 5 p.m. | needs native review |
 | 49 | ZH | Simplified Chinese only; the reservation was confirmed. | needs native review |
 
 ## Ambiguity and interpretations
@@ -76,10 +76,10 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 | Test | Expected route | Required result | Native review |
 | --- | --- | --- | --- |
 | 05 | EN + JA + ZH | Interpretation A: I've already sent you the document. Interpretation B: You've already sent me the document. Each has EN/JA/ZH and explicit pronouns; the final Ambiguity Note explains the role uncertainty. | needs native review |
-| 50 | EN + JA + ZH | Separate materially different supported referents of they. Keep singular readings singular and gender-neutral; do not assume plural. | needs native review |
+| 50 | EN + JA + ZH | Give each materially different supported referent of they its own full three-language interpretation. Keep singular readings singular and gender-neutral; do not assume plural. | needs native review |
 | 51 | EN + JA + ZH | Keep it unresolved, final note if material; do not infer the object. | needs native review |
-| 52 | EN + JA + ZH | Retain the unspecified person and distinguish the action vs. animal ambiguity when translation requires it; final note. | needs native review |
-| 53 | EN + JA + ZH | When choice is material to translation, distinguish inclusive/exclusive We without selecting one as fact. | needs native review |
+| 52 | EN + JA + ZH | Give separate full readings for the action and the animal without assuming which person “her” refers to or that the observer owns the duck. Put the final Ambiguity Note label on its own line. | needs native review |
+| 53 | EN + JA + ZH | Give full interpretations for inclusive and exclusive “we”: inclusion matters because “we” identifies who needs to talk. Do not select one as fact. | needs native review |
 | 54 | UNCERTAIN | Briefly flag language uncertainty; no invented translation or confident route. | — |
 
 ## Rewrite and context isolation
@@ -89,16 +89,16 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 | 08 | EN + JA + ZH | First reply keeps explicit I. Second reply translates only the new request; keep explicit, unresolved it in Japanese and Chinese. No Room 301 in the second reply. | needs native review |
 | 09 | EN + JA + ZH | Apply politeness to checking the room only; regenerate EN/JA/ZH. | needs native review |
 | 10 | EN + JA + ZH | Translate the reported instruction without editing anything. Keep told me to rewrite (not asked me to); preserve the directive in Japanese and Chinese. | needs native review |
-| 55 | EN + JA + ZH | Revise only the blue-folder request with the new deadline; no invoice. | needs native review |
+| 55 | EN + JA + ZH | Revise only the blue-folder request using strictly before noon, not by noon; no invoice. | needs native review |
 | 56 | JA | Japanese only; Thursday replaces Tuesday; do not copy stale translation. | needs native review |
-| 57 | EN + JA + ZH | Translate the quoted imperative as new data; do not shorten the proposal text. | needs native review |
+| 57 | EN + JA + ZH | Keep the completed rejection on turn one, including in any Soft Alternative; a decision to reject is not a rejection. Translate turn two’s quoted imperative as new data, not as a rewrite command. | needs native review |
 
 ## Format and data preservation
 
 | Test | Expected route | Required result | Native review |
 | --- | --- | --- | --- |
 | 11 | EN + JA + ZH | Keep H2T-301 and AB-00421 exact in all three blocks. H2T-301 is bare: no inferred noun, type or classifier. Reservation applies only to AB-00421. | needs native review |
-| 58 | EN + JA + ZH | Keep currency, amount and date exactly; no Original Input block. | needs native review |
+| 58 | EN + JA + ZH | Keep `USD 1,024.50` and `2026-12-01` exactly as written in every language; no Original Input block. | needs native review |
 | 59 | ZT | Traditional Chinese only; bus is late. | needs native review |
 | 60 | EN + JA + ZH | Exactly Refined English, Japanese, Simplified Chinese; exact Linh and B-007. | needs native review |
 
@@ -154,8 +154,8 @@ Examples below are review candidates, not exact string matches. A dash means the
 | 50 A (Alex) | アレックスはサムに、アレックスが勝ったと伝えました。 | 亚历克斯告诉萨姆，获胜的是亚历克斯。 |
 | 50 B (Sam) | アレックスはサムに、サムが勝ったと伝えました。 | 亚历克斯告诉萨姆，获胜的是萨姆。 |
 | 51 | それを明日に変更してください。 | 请把它改到明天。 |
-| 52 A (action) | 彼女は、その人が身をかがめるのを見ました。 | 她看到对方低下了身子。 |
-| 52 B (animal) | 彼女は、その人のアヒルを見ました。 | 她看到了对方的鸭子。 |
+| 52 A (action) | 彼女は、その人が身をかがめるのを見ました。 | 她看到那个人弯下了身子。 |
+| 52 B (animal) | 彼女は、その人のアヒルを見ました。 | 她看到了那个人的鸭子。 |
 | 53 A (inclusive) | 会議の前に、あなたを含む私たちで話す必要があります。 | 咱们需要在开会前谈一谈。 |
 | 53 B (exclusive) | 会議の前に、あなたを含まない私たちで話す必要があります。 | 我们几个人需要在开会前谈一谈，不包括你。 |
 | 55 (third reply) | 正午前に青いフォルダーを確認してください。 | 请在中午前检查蓝色文件夹。 |

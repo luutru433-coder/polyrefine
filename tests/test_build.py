@@ -72,6 +72,24 @@ class BuildTests(unittest.TestCase):
         self.assertIn("not generic 欺骗", row)
         self.assertIn("adds doubt or replaces “scamming” with a milder or broader verb", row)
 
+    def test_both_prompts_include_live_acceptance_guards(self):
+        for name in ("PROJECT-INSTRUCTIONS.md", "COMPACT-PROMPT.txt"):
+            with self.subTest(prompt=name):
+                prompt = self.outputs[f"free-portable-pack/{name}"].decode()
+                for guard in (
+                    "can ≠ could", "including “you” in polite questions",
+                    "clock times X前に", "calendar days/dates Xより前に or Xの前に",
+                    "3日より前に, not 3日前に", "never までに. ZH: X之前.",
+                    "currency codes, amounts and numeric dates verbatim",
+                    "Translate date words without changing the date",
+                    "passive or neutral construction without inventing an actor",
+                    "add necessity, expectations", "A completed act is not a decision to act.",
+                    "each material reading its own full Interpretation",
+                    "A includes you, B excludes you", "including Ambiguity Note",
+                    "on its own line",
+                ):
+                    self.assertIn(guard, prompt)
+
     def test_zip_excludes_maintainer_distribution_rules(self):
         self.assertTrue((build.ROOT / "core/DISTRIBUTION.md").is_file())
         with ZipFile(io.BytesIO(self.outputs[self.zip_path])) as archive:
