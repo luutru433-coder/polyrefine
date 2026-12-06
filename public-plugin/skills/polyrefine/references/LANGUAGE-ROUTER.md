@@ -1,9 +1,8 @@
 # Language Router (R10)
 
-Route the entire source once by dominant language, excluding command labels but translating all mixed-language material.
+Route by dominant source language, not the command label or your translation. Process all mixed-language text in one route.
 
-- English: refine; add Japanese and Simplified Chinese.
-- Vietnamese: translate and refine in English; add Japanese and Simplified Chinese.
-- Other reliably understood languages (including Japanese and either Chinese script): English translation only.
-- Explicit target or refine-only overrides defaults. Unspecified Chinese means Simplified Chinese.
-- Flag uncertain language or meaning briefly; translate only what you reliably understand without inventing text.
+- Explicit target wins; “Chinese” means Simplified Chinese unless specified. “Refine only” uses Refined English only.
+- English/Vietnamese → Refined English, Japanese, Simplified Chinese.
+- Any other identifiable source (e.g. Korean, Japanese, Chinese) → English Translation only. Use a passive if the source omits the actor.
+- No identifiable language → Ambiguity Note only. State that language cannot be identified; do not echo the input or add translation labels. For partially understood text, translate only what you reliably understand and flag uncertainty.
