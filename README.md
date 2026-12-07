@@ -4,6 +4,8 @@ PolyRefine refines English without silently changing who did what, how certain i
 
 ## Try it in ChatGPT
 
+See the [Vietnamese usage guide](docs/USAGE.vi.md) for setup steps, example commands, and how to read the output.
+
 - **Any chat:** copy the full [Compact Prompt](free-portable-pack/COMPACT-PROMPT.txt) into a fresh ChatGPT conversation, then send `I need your help.`
 - **Your own Project:** follow the [Quick Start](free-portable-pack/QUICK-START.md), using the supplied [Project Instructions](free-portable-pack/PROJECT-INSTRUCTIONS.md).
 - Compare your response with the [test examples](free-portable-pack/TEST-EXAMPLES.md). A translation ZIP upload and an external API key are not needed to use the Portable Pack.
@@ -26,7 +28,7 @@ python3 -m unittest discover -s tests
 
 See the [Vietnamese publishing guide](docs/PUBLISH-PLUGIN.vi.md) for step-by-step instructions, ready-to-paste listing fields, and the pre-submit checklist.
 
-Download [polyrefine-1.2.5.zip](dist/polyrefine-1.2.5.zip); use the ZIP as built, not the repository's “Download ZIP” archive.
+Download [polyrefine-1.2.6.zip](dist/polyrefine-1.2.6.zip); use the ZIP as built, not the repository's “Download ZIP” archive.
 
 1. Follow [OpenAI's submission instructions](https://developers.openai.com/plugins/deploy/submission) using your verified OpenAI Platform organization and a role with Apps Management Write.
 2. Choose the skills-only submission path and upload the ZIP. Confirm the listing and support/privacy links, resolve any validation or scanning issues, and submit for review.

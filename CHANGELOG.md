@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.6
+
+- Clarify that explicit target languages override default routing and allow passive or neutral wording when the source omits the actor.
+- Require separate supported named and unnamed pronoun readings, including listener-inclusive and listener-exclusive readings of unresolved “we” in direct proposals and obligations.
+- Add a [Vietnamese usage guide](docs/USAGE.vi.md) for the Portable Pack and ChatGPT Projects.
+- The [three-run Compact Prompt gate](tests/REGRESSION-NOTES.md#126-live-gate) matched 1.2.5 at 57/60, with all 12 critical cases at 3/3. Case 50 now passes; 49, 52 and 53 remain below the threshold.
+
 ## 1.2.5
 
 - Show both Vietnamese pronoun readings with complete language labels, route identifiable non-English/non-Vietnamese sources to English by default, and flag unidentifiable language without echoing the input.

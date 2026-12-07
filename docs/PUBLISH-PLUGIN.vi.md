@@ -12,7 +12,7 @@ Tham khảo [xác minh tổ chức](https://help.openai.com/en/articles/10910291
 
 ## 2. Lấy hoặc dựng đúng gói ZIP
 
-- Lấy tệp `dist/polyrefine-<version>.zip` từ phiên bản đã kiểm thử. Ví dụ, gói của bản 1.2.5 là [polyrefine-1.2.5.zip](../dist/polyrefine-1.2.5.zip). Không dùng nút **Download ZIP** của GitHub để tải cả kho mã. Có tệp ZIP không có nghĩa phiên bản đó đã đủ điều kiện gửi duyệt.
+- Lấy tệp `dist/polyrefine-<version>.zip` từ phiên bản đã kiểm thử. Ví dụ, gói của bản 1.2.6 là [polyrefine-1.2.6.zip](../dist/polyrefine-1.2.6.zip). Không dùng nút **Download ZIP** của GitHub để tải cả kho mã. Có tệp ZIP không có nghĩa phiên bản đó đã đủ điều kiện gửi duyệt.
 - Nếu thay đổi nội dung plugin, cập nhật `VERSION` với một phiên bản SemVer mới cho mỗi bản ZIP sửa đổi rồi dựng lại từ thư mục gốc của kho mã. Sửa quy tắc ở `core/` và thông tin niêm yết ở `templates/plugin.json`, không sửa trực tiếp các tệp sinh tự động trong `public-plugin/`.
 
 ```sh
