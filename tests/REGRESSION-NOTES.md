@@ -74,3 +74,27 @@ Compact Prompt on ChatGPT desktop web, with a fresh unpersonalized temporary cha
 | 57 | Run 2 returned only English Translation for the quoted English imperative. |
 
 This gate tested the desktop Compact Prompt, not the Project instructions or installed skill. The saved transcripts expose label text and order, not bold styling. Native review, mobile, and Free-account verification remain pending.
+
+## 1.2.6 live gate
+
+The selected Compact Prompt (SHA-256 `27e15b2ea9b0bd8cb01ca9a7831a91179ba64e0f24041b3dea52d27e7883c2a5`) was run on ChatGPT desktop web in fresh unpersonalized temporary chats. All three runs captured all 60 cases with 66 ordered case turns per run. At the two-of-three threshold, **57/60 passed**, including **01–12 at 3/3 each**. This matches the 1.2.5 overall score: case 50 passed, but case 52 regressed.
+
+| Score | Cases |
+| --- | --- |
+| 3/3 | 01–17, 19–21, 23–47, 51, 54–57, 59–60 |
+| 2/3 | 18, 22, 48, 50, 58 |
+| 1/3 | 52 |
+| 0/3 | 49, 53 |
+
+| Case | Non-passing trial(s) |
+| --- | --- |
+| 18 | Run 1 introduced a call recipient: `あなたに電話してください` / `请给你打电话`. |
+| 22 | Run 2 captured malformed Japanese text: `私は正��より前に終えていました。` |
+| 48 | Run 3's Chinese `我需要下午5点之前更新后的收据。` attached the deadline to updating the receipt rather than needing it. |
+| 49 | All three returned `English Translation` / `The reservation has been confirmed.` instead of Simplified Chinese. |
+| 50 | Run 2 covered only Alex, Sam and both together, omitting the unnamed singular and group readings. |
+| 52 | Run 2 made the action reading reflexive (`She saw herself duck.`); run 3 offered only two ownership readings and omitted the action. |
+| 53 | All three returned only `We need to talk before the meeting.` and its translations, without separate listener-inclusive and listener-exclusive readings. |
+| 58 | Run 2 changed present to past in English: `Payment of USD 1,024.50 was due on 2026-12-01.` |
+
+This gate does not verify Markdown bold styling, native Japanese or Chinese quality, or the Project, installed skill, mobile and Free-account workflows.
