@@ -4,6 +4,8 @@ PolyRefine refines English without silently changing who did what, how certain i
 
 ## Try it in ChatGPT
 
+See the [Vietnamese usage guide](docs/USAGE.vi.md) for setup steps, example commands, and how to read the output.
+
 - **Any chat:** copy the full [Compact Prompt](free-portable-pack/COMPACT-PROMPT.txt) into a fresh ChatGPT conversation, then send `I need your help.`
 - **Your own Project:** follow the [Quick Start](free-portable-pack/QUICK-START.md), using the supplied [Project Instructions](free-portable-pack/PROJECT-INSTRUCTIONS.md).
 - Compare your response with the [test examples](free-portable-pack/TEST-EXAMPLES.md). A translation ZIP upload and an external API key are not needed to use the Portable Pack.
