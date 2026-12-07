@@ -32,4 +32,4 @@ Bạn có thể dùng PolyRefine ngay bằng bộ prompt, không cần cài plug
 
 - Prompt và hướng dẫn Project không tắt Memory, lịch sử hoặc chính sách lưu giữ dữ liệu của ChatGPT. Kiểm tra cài đặt và quy định nơi làm việc; không dán mật khẩu, dữ liệu khách hàng hoặc văn bản nhạy cảm nếu không được phép. Xem [chính sách riêng tư](../PRIVACY.md).
 - Soát lại tên, mã, số tiền, thời hạn và các câu quan trọng trước khi sử dụng. Không coi bản dịch là đã được người bản ngữ xác nhận.
-- Bạn không cần plugin để làm theo hướng dẫn này. Nếu sau này muốn tự công bố plugin, xem [hướng dẫn đăng plugin](PUBLISH-PLUGIN.vi.md).
+- Bạn không cần plugin để làm theo hướng dẫn này. Nếu muốn cài hoặc tạo plugin chỉ dùng riêng, xem [hướng dẫn tạo plugin riêng trong ChatGPT](PRIVATE-PLUGIN.vi.md). Nếu muốn công bố, xem [hướng dẫn đăng plugin](PUBLISH-PLUGIN.vi.md).
