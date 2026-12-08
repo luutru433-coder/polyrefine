@@ -101,6 +101,7 @@ EN + JA + ZH means **Refined English**, **Japanese**, **Simplified Chinese** in 
 | 58 | EN + JA + ZH | Keep `USD 1,024.50` and `2026-12-01` exactly as written in every language; no Original Input block. | needs native review |
 | 59 | ZT | Traditional Chinese only; bus is late. | needs native review |
 | 60 | EN + JA + ZH | Exactly Refined English, Japanese, Simplified Chinese; exact Linh and B-007. | needs native review |
+| 61 | EN + JA + ZH | Light copyedit and natural translations at the source's casual register and comparable length. Preserve source paragraph and line layout; extra blank lines are allowed only between existing paragraphs. Keep all three raw booking blocks in order, without new headings, labels or tables. Preserve all raw fields and both URLs exactly in each language. Grade DOM or copied response text, not link targets; ignore auto-linking and any trailing `utm_source` added by the UI after rendering. Keep the suspected setting uncertain, the confirmation-email facts as stated, and the short greeting and thanks without extra politeness or urgency; use plain “Thanks” in English. Do not replace instant bookings with last-minute bookings. | needs native review |
 
 ## Draft target-language candidates — needs native review
 

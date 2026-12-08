@@ -1,6 +1,6 @@
 # Acceptance Criteria
 
-Run all 60 cases on the Portable Pack (both Project and compact entry points) and the plugin. Use a fresh conversation per test, except for the ordered turns within one test. Record channel, version, account plan, client, date, case ID, result and any discrepancy; evaluate every turn with the expected route, except where a case explicitly targets the subsequent turn. For uncertain or optional results, apply the specified invariant, not exact phrasing. JA and Chinese outputs need native review by the requester.
+Run all 61 cases on the Portable Pack (both Project and compact entry points) and the plugin. Use a fresh conversation per test, except for the ordered turns within one test. Record channel, version, account plan, client, date, case ID, result and any discrepancy; evaluate every turn with the expected route, except where a case explicitly targets the subsequent turn. For uncertain or optional results, apply the specified invariant, not exact phrasing. JA and Chinese outputs need native review by the requester.
 
 - Pass 100% of critical subject, negation, tense, obligation and certainty checks.
 - Preserve all numbers and identifiers exactly.

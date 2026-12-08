@@ -110,6 +110,11 @@ class BuildTests(unittest.TestCase):
                     "No identifiable language → Ambiguity Note only",
                     "do not echo the input or add translation labels",
                     "reported “would wait” → 待つと, not 待つつもりだと",
+                    "Match source tone and length",
+                    "Short thanks → Thanks (EN).",
+                    "Copy the source layout line-for-line in each language",
+                    "Raw lists stay as raw lines in order",
+                    "Keep URLs byte-for-byte, including link targets",
                 ):
                     self.assertIn(guard, prompt)
 
@@ -161,9 +166,9 @@ class BuildTests(unittest.TestCase):
             "## Draft target-language candidates", 1
         )[0]
         sections = re.split(r"^## .+ \((\d+)\)$", cases, flags=re.MULTILINE)
-        self.assertEqual(sections[1::2], ["10", "10", "8", "8", "8", "6", "6", "4"])
+        self.assertEqual(sections[1::2], ["10", "10", "8", "8", "8", "6", "6", "5"])
         for count, section in zip(sections[1::2], sections[2::2]):
             self.assertEqual(len(re.findall(r"^\*\*Test (\d+)", section, re.MULTILINE)), int(count))
-        expected = [f"{number:02}" for number in range(1, 61)]
+        expected = [f"{number:02}" for number in range(1, 62)]
         self.assertEqual(sorted(re.findall(r"^\*\*Test (\d+)", cases, re.MULTILINE)), expected)
         self.assertEqual(sorted(re.findall(r"^\| (\d+) \|", results, re.MULTILINE)), expected)

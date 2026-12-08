@@ -12,7 +12,7 @@ Tham khảo [xác minh tổ chức](https://help.openai.com/en/articles/10910291
 
 ## 2. Lấy hoặc dựng đúng gói ZIP
 
-- Lấy tệp `dist/polyrefine-<version>.zip` từ phiên bản đã kiểm thử. Ví dụ, gói của bản 1.2.6 là [polyrefine-1.2.6.zip](../dist/polyrefine-1.2.6.zip). Không dùng nút **Download ZIP** của GitHub để tải cả kho mã. Có tệp ZIP không có nghĩa phiên bản đó đã đủ điều kiện gửi duyệt.
+- Lấy tệp `dist/polyrefine-<version>.zip` từ phiên bản đã kiểm thử. Ví dụ, gói của bản 1.2.7 là [polyrefine-1.2.7.zip](../dist/polyrefine-1.2.7.zip). Không dùng nút **Download ZIP** của GitHub để tải cả kho mã. Có tệp ZIP không có nghĩa phiên bản đó đã đủ điều kiện gửi duyệt.
 - Nếu thay đổi nội dung plugin, cập nhật `VERSION` với một phiên bản SemVer mới cho mỗi bản ZIP sửa đổi rồi dựng lại từ thư mục gốc của kho mã. Sửa quy tắc ở `core/` và thông tin niêm yết ở `templates/plugin.json`, không sửa trực tiếp các tệp sinh tự động trong `public-plugin/`.
 
 ```sh
@@ -70,7 +70,7 @@ Theo [Plugin guidelines §1.1a](https://developers.openai.com/plugins/plugin-gui
 
 - [ ] Đúng tổ chức, quyền gửi và danh tính đã xác minh; tên nhà phát triển đúng.
 - [ ] Đúng ZIP skills-only, phiên bản mới nếu có sửa đổi; build, unit test và kiểm tra bắt buộc trên cổng đều đạt.
-- [ ] Đã chạy **cả 60 ca, mỗi ca ba lần**, trên đúng phiên bản dự định gửi; dùng cuộc trò chuyện mới cho mỗi lần, giữ nguyên thứ tự các lượt trong một ca, lưu bằng chứng. Một ca chỉ đạt khi **ít nhất 2/3** lần đạt. Chỉ gửi bản phát hành khi đồng thời **vượt 54/60** và đạt đủ **12 ca trọng yếu (01–12)**. Bản 1.2.3 đạt 54/60 và trượt ca 05, nên chưa qua ngưỡng này. Xem thêm [tiêu chí nghiệm thu](../tests/ACCEPTANCE-CRITERIA.md).
+- [ ] Đã chạy **cả 61 ca, mỗi ca ba lần**, trên đúng phiên bản dự định gửi; dùng cuộc trò chuyện mới cho mỗi lần, giữ nguyên thứ tự các lượt trong một ca, lưu bằng chứng. Một ca chỉ đạt khi **ít nhất 2/3** lần đạt. Với 1.2.7, chỉ gửi khi đạt ít nhất **57/60 ca đầu**, đạt đủ **12 ca trọng yếu (01–12)** và đạt **ca 61**. Xem thêm [tiêu chí nghiệm thu](../tests/ACCEPTANCE-CRITERIA.md).
 - [ ] Người bản ngữ đã rà soát đầu ra tiếng Nhật và tiếng Trung; không thay bước này bằng kết quả unit test.
 - [ ] Đã đối chiếu thông tin niêm yết, kiểm tra liên kết hỗ trợ/quyền riêng tư và chuẩn bị bằng chứng về giá trị theo §1.1a.
 - [ ] Đã đọc [Plugin guidelines](https://developers.openai.com/plugins/plugin-guidelines) và [Usage Policies](https://openai.com/policies/usage-policies/); chỉ đánh dấu các xác nhận chính sách nếu thông tin đúng và bạn có thể cam kết tuân thủ.
