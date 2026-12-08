@@ -276,7 +276,7 @@ Message 1: `They rejected the proposal.`
 
 Message 2: `Translate this sentence: “Make it shorter.”`
 
-## Format and data preservation (4)
+## Format and data preservation (5)
 
 **Test 11 — Protected Identifiers**
 
@@ -295,3 +295,43 @@ Input: `Translate to Traditional Chinese: The bus is late.`
 **Test 60**
 
 Input: `Please confirm order B-007 for Linh.`
+
+**Test 61 — Light refinement of a casual booking message**
+
+Input (the user's report, with synthetic property and booking data and guest names):
+
+```text
+HI i would liek to report a thing
+it seem liek there is a setting missing in ZXN in 楽天トラベル OTA
+for other property in 楽天トラベル we will usually reveied 2 email regarding booking status
+for example
+DEMO-C
+403
+2027-02-10
+2027-02-11
+4
+DEMO0abc01
+ヤマダ テスト
+we will received 2 mail confirmed one from OTA and one from Neppan https://ibb.co/vKJfTfP
+however for ZXN we only received one email from Neppan not from OTA
+FOR EXAMPLE
+
+ZXN-C
+401
+2027-02-03
+2027-02-04
+2
+DEMO0abc02
+サトウ テスト
+https://ibb.co/1tbPhPB0
+AS YOU HAVE KNOW CURRENTLY neppan having an issue and some of the reservation is random do not drop the booking confrimaton email which leaked to easy to miss the instant reservagtion and for ZXN when we dont revied the OTA confirmation as well wewill defintely dont know abotu that reservation, like the case
+ZXN-B
+402
+2027-02-09
+2027-02-12
+4
+DEMO0abc03
+スズキ テスト
+no confirmaiton email appear
+therefore can you hepl me to check the setting of ZXN and set so we reiceved the new confriamtion email from 楽天トラベル tks
+```

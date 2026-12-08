@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.7
+
+- Keep the source's register, length and line layout across refinement and translation. Keep raw values unlabelled and copy URLs, including link targets, unchanged.
+- Add case 61 for light editing of a casual multiline booking message.
+- The [three-run Compact Prompt gate](tests/REGRESSION-NOTES.md#127-live-gate) scored 56/60 on cases 01–60, with all 12 critical cases passing and case 61 passing its URL and layout check at 2/3. The stricter case 48 deadline check would also put 1.2.6 at 56/60. The owner approved 1.2.7 despite the original 57/60 threshold.
+
 ## 1.2.6
 
 - Clarify that explicit target languages override default routing and allow passive or neutral wording when the source omits the actor.

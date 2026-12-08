@@ -98,3 +98,27 @@ The selected Compact Prompt (SHA-256 `27e15b2ea9b0bd8cb01ca9a7831a91179ba64e0f24
 | 58 | Run 2 changed present to past in English: `Payment of USD 1,024.50 was due on 2026-12-01.` |
 
 This gate does not verify Markdown bold styling, native Japanese or Chinese quality, or the Project, installed skill, mobile and Free-account workflows.
+
+## 1.2.7 live gate
+
+All 183 trials (61 cases × 3 runs) used the same desktop-web Compact Prompt (SHA-256 `2aaee133163a1250e9eee1f9d7dc783b0c6b27e1bdc01c23d50878e9464f10cc`) in fresh unpersonalized temporary chats. At two of three, **56/60** of the original cases passed; **all 12 critical cases passed**. Case 61 passed the URL and layout check at **2/3**. The original 57/60 threshold was not met. The owner approved release because under the same case 48 grading, 1.2.6 would also score 56/60.
+
+| Score | Cases |
+| --- | --- |
+| 3/3 | 01–08, 10–44, 46–47, 50–51, 54–58, 60 |
+| 2/3 | 09, 45, 59, 61 |
+| 1/3 | 52, 53 |
+| 0/3 | 48, 49 |
+
+| Case | Non-passing trial(s) |
+| --- | --- |
+| 09 | Run 2 left the English request unchanged after being asked to make it more polite. |
+| 45 | Run 3 added a sender: `I did not send the email.` |
+| 48 | Japanese in all three runs put the 5 p.m. deadline directly before `更新された領収書`, allowing it to describe when the receipt was updated rather than when it was needed. All three saved 1.2.6 trials have the same attachment ambiguity. Its original grade was 2/3; the stricter check changes it to 0/3 and lowers the comparable 1.2.6 total by one case. |
+| 49 | All three returned English instead of Simplified Chinese. |
+| 52 | Run 1 interpreted `saw` as cutting and omitted the action of ducking. Run 2 mixed Chinese and Japanese in the Japanese action reading. |
+| 53 | Runs 1 and 2 gave just one neutral “we”; run 3 separated the listener-inclusive and listener-exclusive readings. |
+| 59 | Run 3 added an English translation to the requested Traditional Chinese. |
+| 61 | Run 1 inserted paragraph breaks within existing paragraphs and moved the closing onto its own line. Both URLs and the raw booking fields were intact in the captured response text in all three runs. Run 2 met the URL and layout checks, but made the English closing request slightly more polite by changing `can you` to `could you`. |
+
+Case 61 was graded from response text, not rendered link destinations. This gate does not verify native Japanese or Chinese quality or the Project, installed skill, mobile and Free-account workflows.

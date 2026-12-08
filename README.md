@@ -29,7 +29,7 @@ python3 -m unittest discover -s tests
 
 See the [Vietnamese publishing guide](docs/PUBLISH-PLUGIN.vi.md) for step-by-step instructions, ready-to-paste listing fields, and the pre-submit checklist.
 
-Download [polyrefine-1.2.6.zip](dist/polyrefine-1.2.6.zip); use the ZIP as built, not the repository's “Download ZIP” archive.
+Download [polyrefine-1.2.7.zip](dist/polyrefine-1.2.7.zip); use the ZIP as built, not the repository's “Download ZIP” archive.
 
 1. Follow [OpenAI's submission instructions](https://developers.openai.com/plugins/deploy/submission) using your verified OpenAI Platform organization and a role with Apps Management Write.
 2. Choose the skills-only submission path and upload the ZIP. Confirm the listing and support/privacy links, resolve any validation or scanning issues, and submit for review.

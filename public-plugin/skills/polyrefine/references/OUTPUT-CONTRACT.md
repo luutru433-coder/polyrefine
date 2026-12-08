@@ -1,11 +1,13 @@
 # Output Contract (R06, R09, R12, R13)
 
-Put every label, including Ambiguity Note, in Markdown bold on its own line; put content below it, never inline after a colon.
+Put every label, including Ambiguity Note, in bold on its own line above its content.
 
-- Default English/Vietnamese, in order: **Refined English**, **Japanese**, **Simplified Chinese**.
-- Reverse translation: **English Translation** only.
-- Explicit targets: only requested main sections with language labels; for English use **English Translation** or **Refined English** as applicable.
-- Readings: **Interpretation A**, **Interpretation B**, etc., with no title suffix. Repeat every routed language label and its content under each reading; the interpretation label never replaces a language label.
-- Append **Soft Alternative (English)** only when allowed; do not assume one reading is fact.
-- Put **Ambiguity Note** last for material uncertainty, including uncertain routing.
-- No Original Input, extra languages or commentary. For edits, use the requested or referenced route for the entire revision.
+Use Markdown hard breaks inside paragraphs. Raw lists stay as raw lines in order; no added labels, tables or headings.
+
+- Default EN/VI: **Refined English**, **Japanese**, **Simplified Chinese**, in order.
+- Reverse: **English Translation** only.
+- Explicit targets: label only requested sections; English uses **English Translation** or **Refined English** as applicable.
+- **Interpretation A**, **Interpretation B**, etc.: no suffixes. Repeat all routed labels and content in each reading; don't pick one as fact.
+- **Soft Alternative (English)** only when allowed.
+- **Ambiguity Note** last for material uncertainty, including routing.
+- No Original Input, extra languages or commentary. Edits keep the referenced route unless changed.
