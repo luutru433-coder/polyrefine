@@ -130,7 +130,8 @@ class BuildTests(unittest.TestCase):
                 for guard in (
                     "can ≠ could", "including “you” in polite questions",
                     "clock times X前に", "calendar days/dates Xより前に or Xの前に",
-                    "3日より前に, not 3日前に", "never までに. ZH: X之前.",
+                    "3日より前に, not 3日前に", "ZH: X之前.",
+                    "“By 5 p.m.” → 午後5時までに; “before 5 p.m.” → 午後5時前に.",
                     "currency codes, amounts and numeric dates verbatim",
                     "Translate date words without changing the date",
                     "passive or neutral construction without inventing an actor",
