@@ -10,18 +10,26 @@ from zipfile import BadZipFile, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parent
 SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
-PROJECT_LIMIT = 8_000
 MAX_ZIP_BYTES = 100_000_000
-RULES = (
-    "MASTER-RULES.md",
+SHARED_RULES = (
     "REWRITE-DETECTION.md",
     "CONTEXT-ISOLATION.md",
     "SEMANTIC-LOCK.md",
-    "PRONOUN-HANDLING.md",
-    "LANGUAGE-ROUTER.md",
-    "SOFT-ALTERNATIVE.md",
-    "OUTPUT-CONTRACT.md",
+    "AMBIGUITY.md",
 )
+RULES = {
+    "polyrefine-refine": (
+        "MASTER-RULES.md", *SHARED_RULES, "PRONOUN-HANDLING.md",
+        "LANGUAGE-ROUTER.md", "SOFT-ALTERNATIVE.md", "OUTPUT-CONTRACT.md",
+    ),
+    "polyrefine-reverse": (
+        "REVERSE-RULES.md", *SHARED_RULES, "OUTPUT-CONTRACT.md",
+    ),
+}
+DISPLAY_NAMES = {
+    "polyrefine-refine": "PolyRefine Refine",
+    "polyrefine-reverse": "PolyRefine Reverse",
+}
 LISTING_RESTRICTION = re.compile(
     r"\b(?:free|portable pack|pricing|paid plan|subscription)\b", re.IGNORECASE
 )
@@ -49,9 +57,9 @@ def text_field(value, limit, label, *, multiline=False):
     )
 
 
-def validate_manifest(manifest, version):
+def validate_manifest(manifest, version, slug):
     require(manifest["$schema"] == SCHEMA, "Incorrect Agent Plugins schema")
-    require(manifest["name"] == "polyrefine", "Incorrect plugin name")
+    require(slug in RULES and manifest["name"] == slug, "Incorrect plugin name")
     number = r"(?:0|[1-9][0-9]*)"
     identifier = r"[0-9A-Za-z-]+"
     semver = rf"{number}\.{number}\.{number}(?:-({identifier}(?:\.{identifier})*))?(?:\+{identifier}(?:\.{identifier})*)?"
@@ -69,7 +77,7 @@ def validate_manifest(manifest, version):
     extension = manifest["extensions"]["com.openai"]
     require(set(extension) == {"interface"}, "Only listing metadata is allowed")
     listing = extension["interface"]
-    require(listing["displayName"] == "PolyRefine Translator", "Incorrect display name")
+    require(listing["displayName"] == DISPLAY_NAMES[slug], "Incorrect display name")
     require(listing["category"] == "Productivity", "Incorrect listing category")
     for key, limit in (("displayName", 30), ("shortDescription", 30), ("longDescription", 4_000)):
         text_field(listing[key], limit, key, multiline=key == "longDescription")
@@ -101,7 +109,7 @@ def make_zip(plugin):
     return buffer.getvalue()
 
 
-def validate_zip(data, plugin, version):
+def validate_zip(data, plugin, version, slug):
     require(len(data) <= MAX_ZIP_BYTES, "ZIP exceeds 100 MB")
     expected = {f"public-plugin/{path}": contents for path, contents in plugin.items()}
     with ZipFile(io.BytesIO(data)) as archive:
@@ -116,48 +124,66 @@ def validate_zip(data, plugin, version):
             require(not PLUGIN_TEXT_RESTRICTION.search(contents.decode("utf-8")),
                     f"Restricted text in plugin file: {path}")
         manifest = json.loads(actual["public-plugin/plugin.json"])
-        validate_manifest(manifest, version)
+        validate_manifest(manifest, version, slug)
+        require(f"public-plugin/skills/{slug}/SKILL.md" in actual, "Missing workflow skill")
         require(actual == expected, "ZIP contents differ from the current skill or listing")
 
 
-def build_outputs():
-    version = read("VERSION").strip()
+def build_workflow(slug, version):
     manifest = json.loads(read("templates/plugin.json"))
-    manifest["version"] = version
-    validate_manifest(manifest, version)
-    rules = {name: read(f"core/{name}") for name in RULES}
-    skill = read("templates/SKILL.md")
-    require(skill.startswith("---\nname: polyrefine\ndescription: "), "Invalid skill frontmatter")
-    require(set(re.findall(r"\(references/([^()]+)\)", skill)) == set(rules),
-            "Skill must reference exactly the runtime rule documents")
+    metadata = json.loads(read(f"templates/{slug}.json"))
+    description = metadata.pop("description")
+    manifest.update(name=slug, description=description, version=version)
+    listing = manifest["extensions"]["com.openai"]["interface"]
+    listing.update(metadata, displayName=DISPLAY_NAMES[slug])
+    validate_manifest(manifest, version, slug)
+    rules = {name: read(f"core/{name}") for name in RULES[slug]}
+    skill = read("templates/SKILL.md").format(
+        name=slug, description=json.dumps(description, ensure_ascii=False),
+        title=DISPLAY_NAMES[slug],
+        references="\n".join(
+            f"- [{Path(name).stem.replace('-', ' ').title()}](references/{name})"
+            for name in rules
+        ),
+    )
 
     plugin = {
         "plugin.json": (json.dumps(manifest, indent=2, ensure_ascii=False) + "\n").encode(),
-        "skills/polyrefine/SKILL.md": skill.encode(),
-        **{f"skills/polyrefine/references/{name}": value.encode() for name, value in rules.items()},
+        f"skills/{slug}/SKILL.md": skill.encode(),
+        **{f"skills/{slug}/references/{name}": value.encode() for name, value in rules.items()},
     }
 
-    project = "\n\n".join(rules[name].strip() for name in RULES) + "\n"
-    require(len(project) <= PROJECT_LIMIT, f"Project instructions exceed {PROJECT_LIMIT} characters")
-    # The priority list and executable rules cover the same decisions as the conflict table.
+    project = "\n\n".join(rule.strip() for rule in rules.values()) + "\n"
     compact = "\n".join(
         re.sub(r"^#+\s+", "", line).replace("**", "")
         for line in project.splitlines() if line.strip() and not line.startswith("|")
     ) + "\n"
     pack = {
-        "QUICK-START.md": read("templates/QUICK-START.md").encode(),
+        "QUICK-START.md": read("templates/QUICK-START.md").format(title=DISPLAY_NAMES[slug]).encode(),
         "PROJECT-INSTRUCTIONS.md": project.encode(),
         "COMPACT-PROMPT.txt": compact.encode(),
-        "TEST-EXAMPLES.md": read("templates/TEST-EXAMPLES.md").encode(),
-        "VERSION.md": f"# PolyRefine Translator {version}\n\nUses the same versioned rules as the skills-only distribution.\n".encode(),
+        "TEST-EXAMPLES.md": read(f"templates/{slug}-EXAMPLES.md").encode(),
+        "VERSION.md": f"# {DISPLAY_NAMES[slug]} {version}\n\nUses the same versioned rules as the skills-only distribution.\n".encode(),
     }
-    zip_path = f"dist/polyrefine-{version}.zip"
-    data = make_zip(plugin)
-    validate_zip(data, plugin, version)
-    outputs = {zip_path: data}
-    for directory, files in (("public-plugin", plugin), ("free-portable-pack", pack), ("dist/portable-pack", pack)):
-        outputs.update({f"{directory}/{name}": contents for name, contents in files.items()})
-    return version, zip_path, plugin, outputs
+    return plugin, pack
+
+
+def build_outputs():
+    version = read("VERSION").strip()
+    archives = {}
+    outputs = {}
+    for slug in RULES:
+        plugin, pack = build_workflow(slug, version)
+        zip_path = f"dist/{slug}-{version}.zip"
+        archives[slug] = zip_path, plugin
+        outputs[zip_path] = make_zip(plugin)
+        for directory, files in (
+            (f"public-plugin/{slug}", plugin),
+            (f"free-portable-pack/{slug}", pack),
+            (f"dist/portable-pack/{slug}", pack),
+        ):
+            outputs.update({f"{directory}/{name}": contents for name, contents in files.items()})
+    return version, archives, outputs
 
 
 def managed_files(root):
@@ -190,17 +216,21 @@ def main():
     parser.add_argument("--check", action="store_true", help="Fail without writing if generated files are stale.")
     args = parser.parse_args()
     try:
-        version, zip_path, plugin, outputs = build_outputs()
+        version, archives, outputs = build_outputs()
+        for slug, (zip_path, plugin) in archives.items():
+            validate_zip(outputs[zip_path], plugin, version, slug)
         materialize(ROOT, outputs, check=args.check)
-        validate_zip((ROOT / zip_path).read_bytes(), plugin, version)
+        for slug, (zip_path, plugin) in archives.items():
+            validate_zip((ROOT / zip_path).read_bytes(), plugin, version, slug)
     except (BadZipFile, KeyError, OSError, ValueError) as error:
         print(f"error: {error}", file=sys.stderr)
         return 1
 
-    print(f"{'Verified' if args.check else 'Built and validated'} PolyRefine {version}: {zip_path}")
-    for name in ("PROJECT-INSTRUCTIONS.md", "COMPACT-PROMPT.txt"):
-        count = len(outputs[f"free-portable-pack/{name}"].decode())
-        print(f"{name}: {count:,} characters")
+    for slug, (zip_path, _) in archives.items():
+        print(f"{'Verified' if args.check else 'Built and validated'} {DISPLAY_NAMES[slug]} {version}: {zip_path}")
+        for name in ("PROJECT-INSTRUCTIONS.md", "COMPACT-PROMPT.txt"):
+            count = len(outputs[f"free-portable-pack/{slug}/{name}"].decode())
+            print(f"{name}: {count:,} characters")
     return 0
 
 

@@ -1,0 +1,9 @@
+{
+  "description": "Use PolyRefine Refine to lightly edit English or Vietnamese source text into Refined English, Japanese and Simplified Chinese without changing its meaning.",
+  "shortDescription": "Refine EN/VI into EN/JA/ZH",
+  "longDescription": "PolyRefine Refine lightly edits English or Vietnamese text and returns Refined English, Japanese and Simplified Chinese. It keeps the source tone, line layout, roles, timing, certainty, identifiers and links. Materially ambiguous readings get separate labeled outputs. A clear revision edits the referenced result instead of treating the instruction as new source text.",
+  "defaultPrompt": [
+    "Refine and translate: I need your help with order B-007.",
+    "Refine and translate: Anh đã gửi tài liệu cho em rồi."
+  ]
+}
