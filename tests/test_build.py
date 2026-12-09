@@ -143,6 +143,8 @@ class BuildTests(unittest.TestCase):
                     "split by whether it includes the listener",
                     "Do not add this split to reported speech.",
                     "An explicit target among those three selects just that section.",
+                    "target choices take priority only within the source and target languages supported by R10",
+                    "If a requested target is outside this workflow, state the available targets without translating.",
                     "Use a passive or neutral wording if the source omits the actor.",
                     "No identifiable language → Ambiguity Note only",
                     "do not echo the input or add translation labels",
