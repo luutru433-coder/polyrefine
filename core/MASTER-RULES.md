@@ -64,7 +64,7 @@ Isolate (R07/R12), lock, route (R10). Fix only spelling, grammar, casing, punctu
 ## Priority (highest first)
 
 0. System requirements and safety policies.
-1. Explicit revisions and target choices take priority only within the source and target languages supported by R10. Follow R10's rejection rules even for an explicit instruction. Change meaning only as explicitly requested.
+1. Apply clear revisions to the referenced Refine output regardless of its language. Explicit target choices must be supported by R10, and new source text must meet R10's source-language requirement. Change meaning only as explicitly requested.
 2. R01, R04, R09, R11 — subjects, meaning and ambiguity.
 3. R02, R13 — negative force.
 4. R07, R12 — context control.
