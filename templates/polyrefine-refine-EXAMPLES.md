@@ -10,5 +10,6 @@ Send each example in its own chat after setting up the instructions. For the rew
 | 1. `Please check the room.` 2. `Make it more polite.` | Regenerate the three sections; only the politeness changes. |
 | `Can you check this before noon?` | Keep Can and explicit “you” (including in Japanese). Keep the deadline exclusive: Japanese 正午前に, Chinese 中午之前. |
 | `Translate to Traditional Chinese: The bus is late.` | No translation. State the supported targets: English, Japanese and Simplified Chinese. |
+| `Translate to Chinese: The bus is late.` | Only the **Simplified Chinese** section: 公交车晚点了。 |
 | `We need to talk before the meeting.` | Separate full interpretations for inclusive and exclusive “we”; put the final Ambiguity Note label on its own line. |
 | `Payment of USD 1,024.50 is due on 2026-12-01.` | Copy `USD 1,024.50` and `2026-12-01` unchanged in all three languages. |

@@ -161,6 +161,10 @@ class BuildTests(unittest.TestCase):
                     "更新済みの領収書が午後5時前に必要です",
                 ):
                     self.assertIn(guard, prompt)
+                self.assertIn(
+                    "An unqualified “Chinese” target (e.g. “Translate to Chinese:”) means Simplified Chinese only.",
+                    prompt.replace("**", ""),
+                )
 
     def test_reverse_prompts_are_english_only_and_share_semantic_guards(self):
         for name in PROMPTS:
