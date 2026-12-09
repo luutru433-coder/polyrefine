@@ -27,6 +27,9 @@ class BuildTests(unittest.TestCase):
                 prefix = f"free-portable-pack/{slug}/"
                 project, compact = (self.outputs[prefix + name].decode() for name in PROMPTS)
                 self.assertLess(len(compact), len(project))
+                for prompt in (project, compact):
+                    self.assertIn("reproduce the source's line breaks exactly in each language section", prompt)
+                    self.assertIn("same line count and blank-line positions", prompt)
                 skill = plugin[f"skills/{slug}/SKILL.md"].decode()
                 self.assertTrue(skill.startswith(f"---\nname: {slug}\ndescription: "))
                 self.assertEqual(re.findall(r"\(references/([^()]+)\)", skill), list(build.RULES[slug]))
