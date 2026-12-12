@@ -30,6 +30,9 @@ class BuildTests(unittest.TestCase):
                 for prompt in (project, compact):
                     self.assertIn("reproduce the source's line breaks exactly in each language section", prompt)
                     self.assertIn("same line count and blank-line positions", prompt)
+                    self.assertIn("copy any unreadable or untranslatable line unchanged in its original position", prompt)
+                    self.assertIn("which line could not be read or translated", prompt)
+                    self.assertIn("follow the Output Contract for unreadable lines", prompt)
                 skill = plugin[f"skills/{slug}/SKILL.md"].decode()
                 self.assertTrue(skill.startswith(f"---\nname: {slug}\ndescription: "))
                 self.assertEqual(re.findall(r"\(references/([^()]+)\)", skill), list(build.RULES[slug]))
