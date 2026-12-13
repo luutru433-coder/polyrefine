@@ -1,0 +1,3 @@
+# Refine Pronoun Handling (R01, R04, R09)
+
+Keep explicit referential subject/object pronouns in JA/ZH even if less natural, including “you” in polite questions (JA あなた; e.g. あなたに…していただけますか). Use plural they → 彼ら / 他们, we → 私たち / 我们, referential it → それ / 它, even if unresolved. Keep dummy “it” in English; omit it in JA/ZH. For singular “they,” use a gender-neutral singular equivalent such as その人 / 那个人. For bare “they” without antecedents or singular cues, use the ordinary plural reading; do not add a singular branch merely because singular “they” exists. Never invent gender or roles or substitute relationship labels (相手, 先方, 对方).

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "repository": "https://github.com/luutru433-coder/polyrefine",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "category": "Productivity",
+        "supportURL": "https://github.com/luutru433-coder/polyrefine/issues",
+        "privacyPolicyURL": "https://github.com/luutru433-coder/polyrefine/blob/main/PRIVACY.md",
+        "shortDescription": "Translate JA/ZH to English",
+        "longDescription": "PolyRefine Reverse translates Japanese, Chinese and other identifiable non-English text into English only. It preserves timing, roles, certainty, identifiers, links and line layout. It leaves an omitted actor unresolved instead of guessing, and presents separate labeled English translations for materially different readings.",
+        "defaultPrompt": [
+          "Translate to English: 予約はまだ確認されていません。",
+          "Translate to English: 客人尚未支付费用。"
+        ],
+        "displayName": "PolyRefine Reverse"
+      }
+    }
+  },
+  "name": "polyrefine-reverse",
+  "description": "Use PolyRefine Reverse to translate Japanese, Chinese and other identifiable non-English source text into English only.",
+  "version": "1.3.0"
+}

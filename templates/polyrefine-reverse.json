@@ -1,0 +1,9 @@
+{
+  "description": "Use PolyRefine Reverse to translate Japanese, Chinese and other identifiable non-English source text into English only.",
+  "shortDescription": "Translate JA/ZH to English",
+  "longDescription": "PolyRefine Reverse translates Japanese, Chinese and other identifiable non-English text into English only. It preserves timing, roles, certainty, identifiers, links and line layout. It leaves an omitted actor unresolved instead of guessing, and presents separate labeled English translations for materially different readings.",
+  "defaultPrompt": [
+    "Translate to English: 予約はまだ確認されていません。",
+    "Translate to English: 客人尚未支付费用。"
+  ]
+}

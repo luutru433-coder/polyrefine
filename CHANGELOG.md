@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0
+
+- Split the workflow into two separate skills-only plugins and matching prompts: Refine for English/Vietnamese → Refined English, Japanese and Simplified Chinese; Reverse for Japanese/Chinese and other non-English → English only.
+- Remove the builder's 8,000-character instruction limit. Preserve request modals and source line breaks; translate visible Markdown link text without changing link targets.
+- The ZIPs are for private testing. ChatGPT installation and live translation quality are not verified for this version.
+
 ## 1.2.7
 
 - Keep the source's register, length and line layout across refinement and translation. Keep raw values unlabelled and copy URLs, including link targets, unchanged.
